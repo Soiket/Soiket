@@ -17,9 +17,21 @@
 
 ## About Me
 
-I'm a **Cloud Engineer** specializing in infrastructure automation, virtualization, Kubernetes, and cloud-native technologies. I design, build, and maintain scalable infrastructure environments — from bare-metal server management to fully orchestrated Kubernetes clusters and private cloud platforms.
+I am a Senior Engineer with 7+ years of experience in Cloud and Infrastructure Engineering, specializing in OpenStack, Ceph, Kubernetes, and Linux system administration.
+I have hands-on experience in designing, developing, deploying, and managing OpenStack private cloud infrastructure integrated with Ceph storage. I also manage production environments, virtual machines, backup and disaster recovery, and high-availability infrastructure.
 
-I believe that good infrastructure should be **invisible** — reliable, self-healing, and automated enough that teams can focus on building products instead of fighting systems.
+My technical experience includes:
+OpenStack Cloud Infrastructure
+Ceph Distributed Storage
+Kubernetes & Docker
+Linux Server Administration
+Backup & Disaster Recovery
+Cloud Networking & High Availability
+Prometheus, Grafana, Nagios & Cacti
+Python and Bash Scripting
+
+I enjoy learning new technologies, solving technical challenges, improving infrastructure performance, and building reliable and scalable IT solutions.
+I am always interested in expanding my knowledge and exploring new opportunities in cloud computing and infrastructure engineering.
 
 > *Automate. Scale. Deploy. Repeat.*
 
