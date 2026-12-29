@@ -1,6 +1,6 @@
 # Hi, I'm Md Mynul Islam Soiket 👋
 
-**Senior Engineer at Fiber@Home, Dhaka.** I build and run private clouds with OpenStack, Kubernetes and Ceph, backed by 7+ years of Linux infrastructure work.
+Senior Cloud & Infrastructure Engineer | OpenStack | Kubernetes | Ceph | ‌Linux.
 
 > Automate. Scale. Deploy. Repeat.
 
